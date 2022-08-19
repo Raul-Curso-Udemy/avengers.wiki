@@ -3,4 +3,4 @@
 Hola mundo!
 
 ### Contacto
-Escribir
+Escribir [aquí](contacto)
